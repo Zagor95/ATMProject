@@ -1,18 +1,6 @@
 # ATMProject
-Hi,
+# ATM Simulator
 
-I built a small project, an ATM simulator in Python.
+A simple console ATM simulation written in Python. The user logs in with a PIN (one extra attempt, then the card is blocked). After that, they can check the balance, make a deposit, or withdraw cash. Withdrawals must be multiples of 1000 RSD, include a 2% fee, and need confirmation above 20,000 RSD.
 
-It runs in the console: PIN check (2 attempts), balance, deposit, and
-withdrawal with a fee and a confirmation step for larger amounts.
-
-It would help me a lot if you could take a look at:
-1. Whether the code is readable and well organized (functions, variable names)
-2. Whether I'm doing anything that isn't considered good practice in Python
-3. Whether the code meets the requirements of the task you gave me, and if
-   anything is missing or doesn't match the assignment
-
-This is my first project, so any feedback is very welcome.
-
-Thanks in advance!
-Alex
+Run with: `python main.py`
